@@ -38,7 +38,11 @@ sudo phpenmod mbstring
 sudo systemctl restart apache2
 ```
 
+__Error de conexion MySQL__
+```
+sudo mysql -u root -p
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'TU_CLAVE_DE_MYSQL';
+```
 
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'hola.01';
 
 
