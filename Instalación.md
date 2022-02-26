@@ -31,6 +31,8 @@ chmod -R 777 chats
 ```
 
 ----
+### Pasos para instalar en Ubuntu Server con MySQL
+
 [![Instalar PhpMyAdmin](https://img.youtube.com/vi/iaAFRT1bkrg/0.jpg)](https://www.youtube.com/watch?v=iaAFRT1bkrg)
 
 __Instalar MySQL y PhpMyadmin__
