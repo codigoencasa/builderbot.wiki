@@ -1,6 +1,6 @@
 ### Pasos para instalar en Ubuntu Server
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JLxXHo0kags/0.jpg)](https://www.youtube.com/watch?v=JLxXHo0kags)
+[![Instalar Bot en Ubuntu](https://img.youtube.com/vi/JLxXHo0kags/0.jpg)](https://www.youtube.com/watch?v=JLxXHo0kags)
 
 __Actualizar Server__
 ```
@@ -29,6 +29,9 @@ sudo npm install --unsafe-perm=true --allow-root
 sudo npm install puppeteer --unsafe-perm=true --allow-root
 chmod -R 777 chats
 ```
+
+----
+[![Instalar PhpMyAdmin](https://img.youtube.com/vi/iaAFRT1bkrg/0.jpg)](https://www.youtube.com/watch?v=iaAFRT1bkrg)
 
 __Instalar MySQL y PhpMyadmin__
 ```
