@@ -1,5 +1,5 @@
 ### Pasos para instalar en Ubuntu Server
-
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JLxXHo0kags/0.jpg)](https://www.youtube.com/watch?v=JLxXHo0kags)
 __Actualizar Server__
 ```
 sudo apt-get update
