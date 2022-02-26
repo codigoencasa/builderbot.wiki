@@ -15,6 +15,14 @@ sudo npm install --unsafe-perm=true --allow-root
 sudo npm install puppeteer --unsafe-perm=true --allow-root
 chmod -R 777 chats
 
+sudo apt install apache2
+sudo apt install mysql-server
+
 sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl
 sudo phpenmod mbstring
 sudo systemctl restart apache2
+
+
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'hola.01';
+
+
