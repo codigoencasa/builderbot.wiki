@@ -8,3 +8,5 @@
 > Para mayor seguridad eliminar __node_modules__ y el archivo __package-lock.json__ y luego de borrar estas dos cosas ejecutar.
 
 `npm install`
+
+> Para mayor información puedes unirte al telegram https://t.me/leifermendez
