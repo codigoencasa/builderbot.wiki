@@ -8,7 +8,7 @@ Soy una sola persona que mantiene este proyecto en los tiempos libres por los cu
 
 ### ¿Funciona Multi-Device? Si
 La version multi device para la fecha que estoy escribiendo esto aún en muchos dispositivos se esta en _Beta_ pero ya tenemos soporte y posiblemente se realizaran actualizaciones frecuentemente.
-Para activar solo debes de cambiar en las variables de entorno __.env__ 
+Para activar solo debes de cambiar en las variables de entorno __.env__  __[Ver archivo](https://github.com/leifermendez/bot-whatsapp/blob/main/.env.example#L12)__
 ```
 MULTI_DEVICE=false
 ```
